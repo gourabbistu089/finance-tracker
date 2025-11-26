@@ -1,0 +1,7 @@
+fastapi
+uvicorn[standard]
+python-jose[cryptography]    # for JWT
+passlib[bcrypt]             # password hashing
+python-dotenv               # load .env
+motor                       # async MongoDB driver
+pydantic
